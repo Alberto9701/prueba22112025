@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        let idContador = 3;
+        //funcion para generar un nuevo cuadro
+        function generarCuadro(){
+            idContador++;
+            //crear un nuevo div
+            const nuevoCuadro = document.createElement("div");
+            //agregar clase al nuevo div
+            nuevoCuadro.classList.add("nuevoCuadro");
+            //agregar contenido al nuevo div
+            nuevoCuadro.innerHTML = "<div id='${idContador}' class='primerContenedor'><h2>Nuevo Cuadro</h2><textarea cols='30' rows='10'></textarea></div>";
+            //agregar el nuevo div al contenedor principal
+            document.querySelector(".contenedorPrincipal").appendChild(nuevoCuadro);
+        }
+
+        function eliminarCuadro(){
+            const contenedor = document.querySelector(".contenedorPrincipal");
+            if(contenedor.lastChild){
+                contenedor.removeChild(contenedor.lastChild);
+            }
+        }
+
+        //eliminar cuadro especifico
+        function eliminarCuadroEspecifico(cuadro){
+            cuadro.parentNode.removeChild(cuadro);
+        }
+    </script>
+    
+    <div class="contenedorBotones">
+        <button onclick="generarCuadro()"> Generar nuevo cuadro</button>
+        <button onclick="eliminarCuadro()"> Eliminar Cuadro</button>
+        <input type="number" id="numeroCuadro" placeholder="Número de cuadro a eliminar">
+        <button onclick="eliminarCuadroEspecifico(document.querySelectorAll('.nuevoCuadro')[document.getElementById('numeroCuadro').value - 1])"> Eliminar cuadro específico</button>
+    </div>
+
+
+
+    <div class="contenedorPrincipal">
+        <div id="1" class="nuevoCuadro">
+            <h2>Escribir texto</h2>
+            <textarea name="" id="" cols=">30" rows="10"></textarea>
+        </div>
+
+        <div id="2" class="nuevoCuadro">
+            <h2>Escribir texto</h2>
+            <textarea name="" id=""></textarea>
+        </div>
+
+
+
+
+
+    </div>
+
+
+    
+
+
+
+</body>
+</html>

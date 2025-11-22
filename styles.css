@@ -1,0 +1,49 @@
+.contenedorBotones {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.primerContenedor {
+    /*display: block;*/
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    background-color: beige;
+
+    border-color: black;
+}
+
+   
+
+.segundoContenedor {
+    /*display: block;*/
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    background-color: lightblue;
+
+    border-color: black;
+
+    
+}
+
+
+.contenedorPrincipal {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+
+.nuevoCuadro{
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    background-color: lightblue;
+
+    border-color: black;
+
+}
